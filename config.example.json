@@ -1,0 +1,30 @@
+{
+    "url": "https://jobs.army.mod.uk/how-to-join/can-i-apply/nationality/",
+    "checkInterval": "daily",
+    "keywords": {
+        "closed": [
+            "CURRENTLY CLOSED",
+            "currently closed"
+        ],
+        "open": [
+            "applications are open",
+            "now accepting",
+            "accepting applications"
+        ]
+    },
+    "notifications": {
+        "desktop": true,
+        "email": {
+            "enabled": false,
+            "onlyWhenOpen": true,
+            "service": "gmail",
+            "from": "your-email@gmail.com",
+            "to": "recipient@gmail.com",
+            "password": "YOUR_APP_PASSWORD_HERE"
+        }
+    },
+    "storage": {
+        "lastCheckFile": "last_check.json",
+        "logFile": "monitor.log"
+    }
+}

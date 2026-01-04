@@ -1,0 +1,13 @@
+# Dependencies
+node_modules/
+
+# Sensitive config (contains passwords)
+config.json
+
+# Runtime files
+last_check.json
+monitor.log
+
+# OS files
+.DS_Store
+Thumbs.db
